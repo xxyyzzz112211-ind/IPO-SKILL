@@ -1,0 +1,75 @@
+{
+  "draft": {
+    "doc_id": "draft",
+    "offer_id": "fixture",
+    "published_at": "2024-05-01T12:00:00+05:30",
+    "available_at": "2024-05-01T12:00:00+05:30",
+    "source_ref": "synthetic",
+    "facts": [
+      {
+        "field": "assets",
+        "raw": "9000",
+        "unit": "INR_lakh",
+        "scope": "group",
+        "period": "FY23",
+        "verified": true,
+        "page_ref": "p5"
+      },
+      {
+        "field": "equity",
+        "raw": "60.00",
+        "unit": "INR_cr",
+        "scope": "group",
+        "period": "FY23",
+        "verified": true,
+        "page_ref": "p5"
+      },
+      {
+        "field": "liabilities",
+        "raw": "40.00",
+        "unit": "INR_cr",
+        "scope": "group",
+        "period": "FY23",
+        "verified": true,
+        "page_ref": "p5"
+      }
+    ]
+  },
+  "filing": {
+    "doc_id": "rhp",
+    "offer_id": "fixture",
+    "published_at": "2024-05-01T12:00:00+05:30",
+    "available_at": "2024-05-01T12:00:00+05:30",
+    "source_ref": "synthetic",
+    "facts": [
+      {
+        "field": "assets",
+        "raw": "100.00",
+        "unit": "INR_cr",
+        "scope": "group",
+        "period": "FY23",
+        "verified": true,
+        "page_ref": "p5"
+      },
+      {
+        "field": "equity",
+        "raw": "60.00",
+        "unit": "INR_cr",
+        "scope": "group",
+        "period": "FY23",
+        "verified": true,
+        "page_ref": "p5"
+      },
+      {
+        "field": "liabilities",
+        "raw": "40.00",
+        "unit": "INR_cr",
+        "scope": "group",
+        "period": "FY23",
+        "verified": true,
+        "page_ref": "p5"
+      }
+    ]
+  },
+  "cutoff": "2024-05-01T12:00:00+05:30"
+}

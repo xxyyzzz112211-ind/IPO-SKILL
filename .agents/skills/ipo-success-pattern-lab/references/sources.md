@@ -29,7 +29,7 @@ Try primary public files first. Use a documented bhavcopy provider where its exc
 
 ## Original package audit
 
-The three user-provided inputs were inspected as files. The following are the observed baselines in a local Python 3.12.16 environment with workbook dependencies available. They are independent of market data access.
+The following historical audit is reproduced from v2.0.0. Its original inputs are absent from this development package. The earlier author reported inspecting three files. The following are the observed baselines in a local Python 3.12.16 environment with workbook dependencies available. They are independent of market data access.
 
 | Input | Files | Observed status | SHA-256 of supplied file |
 |---|---:|---|---|

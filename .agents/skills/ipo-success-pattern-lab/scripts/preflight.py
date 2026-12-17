@@ -15,7 +15,9 @@ def audit(root):
     if sys.version_info<(3,10):
         errors.append("Requires Python 3.10+")
     if not manifest["files"] or not {"SKILL.md","scripts/selftest.py","scripts/outcomes.py",
-            "scripts/checkpoint.py","scripts/financials.py","scripts/patterns.py"}<=set(manifest["files"]):
+            "scripts/checkpoint.py","scripts/financials.py","scripts/patterns.py",
+            "scripts/universe.py","scripts/filings.py","scripts/source_audit.py",
+            "scripts/test_build.py","scripts/validation.py"}<=set(manifest["files"]):
         errors.append("incomplete manifest")
     for name,digest in manifest["files"].items():
         p=root/name
@@ -45,7 +47,8 @@ def main():
     if args.workdir:
         report["free_GB"]=round(shutil.disk_usage(args.workdir).free/1e9,2)
     if args.test and not report["errors"]:
-        run=subprocess.run([sys.executable,"-B",str(root/"scripts"/"selftest.py")],
+        run=subprocess.run([sys.executable,"-B","-m","unittest","selftest","test_build"],
+                           cwd=root/"scripts",
                            text=True,capture_output=True)
         report["tests"]=run.stderr.strip().splitlines()[-3:]
         if run.returncode:

@@ -7,6 +7,10 @@ description: Study Indian Mainboard, NSE Emerge and BSE SME IPOs for 20% and 30%
 
 Use the [master prompt](references/IPO_Master_Prompt_v2.md) as the full specification. Start with the appropriate route. Work in read-only financial research. Keep user files and the study outside this skill folder.
 
+## Development build 2.1.0-dev.1
+
+Read the [development workflow](references/development.md) before ingesting any data. Use Python 3.10 or later. Verify the local package and journal before work. The default study takes the most recent 200 eligible Mainboard and 200 combined SME offers. Reserve the latest 30% by date, keep ties together and use seed 20261217. Require approved historical evidence before freezing the population. Use the new source audit, universe selection, filing comparisons and validation checks where applicable. Keep the final holdout inaccessible to development. No fitted model is included.
+
 ## Select the requested scope
 
 - **Build or improve a skill** — read the controls, sections 0 and 10–13 and the [integration and source notes](references/sources.md). Deliver tested components and distinguish any pending market work. Do not start a 400-company analysis for a packaging request.

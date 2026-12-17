@@ -70,6 +70,10 @@ def result(x, window=25):
             require(d in bydate, "missing session "+d)
             r = bydate[d]
             require(r.get("status") in ("trade","no_trade"), "unresolved trading status "+d)
+            for key in ("id", "venue", "isin"):
+                if key in r:
+                    require(key in x and r[key] == x[key], "identity mismatch "+d)
+            require(r.get("currency", x.get("currency", "INR")) == "INR", "currency mismatch "+d)
             factor = num(r["factor_num"])/num(r["factor_den"])
             if factor != previous_factor:
                 require(i>1 and str(r.get("action_ref") or "").strip(), "unverified factor change "+d)
@@ -112,7 +116,10 @@ def result(x, window=25):
         for cl in closes:
             peak=max(peak,cl)
             dd=min(dd,cl/peak-1)
-        out.update(close1_pct=pct(closes[0]/issue),high1_pct=pct(highs[0]/issue),
+        out.update(min_close_date=dates[closes.index(min(closes))],
+                   min_low_date=dates[lows.index(min(lows))],
+                   listing_volume=str(bydate[start]["volume"]) if bydate[start].get("volume") is not None else None,
+                   close1_pct=pct(closes[0]/issue),high1_pct=pct(highs[0]/issue),
                    low1_pct=pct(lows[0]/issue),min_close_pct=pct(min(closes)/issue),
                    min_low_pct=pct(min(lows)/issue),min_close_day=closes.index(min(closes))+1,
                    close25_pct=pct(closes[-1]/issue),peak_close_pct=pct(max(closes)/issue),
@@ -125,6 +132,9 @@ def result(x, window=25):
             lab=classify(o,closes,issue,t)
             out.update({f"label{t}":lab,f"pop{t}":o>=cut,f"breaches{t}":len(below),
                         f"first_breach{t}":below[0] if below else None,
+                        f"first_breach_date{t}":dates[below[0]-1] if below else None,
+                        f"survived{t}":{str(day):not below or below[0]>day for day in (1,5,10,15,20,25)}
+                                      if o>=cut else None,
                         f"low_rule{t}":o>=cut and min(lows)>=cut,
                         f"close_rule{t}":not below,f"relaxed_rule{t}":o>=cut and len(below)<=2,
                         f"endpoint_rule{t}":o>=cut and closes[-1]>=cut,

@@ -1,6 +1,7 @@
 """Single-writer checkpoint journal. Each commit records only new, immutable artifacts."""
 import argparse
 import csv
+from contextlib import contextmanager
 from datetime import datetime, timezone, timedelta
 import hashlib
 import json
@@ -145,6 +146,40 @@ def bundle(root,target):
     return s
 
 
+@contextmanager
+def single_writer(root):
+    """Serialize journal commands. Investigate an abandoned lock before removing it."""
+    root = root.resolve()
+    lock = root.with_name("."+root.name+".journal.lock")
+    with lock.open("x", encoding="ascii") as f:
+        try:
+            f.write(str(os.getpid()))
+            f.flush()
+            yield
+        finally:
+            f.close()
+            lock.unlink()
+
+
+def restore(archive, digest, target):
+    check(not target.exists() and sha(archive) == digest, "restore target exists or digest mismatch")
+    with tempfile.TemporaryDirectory(dir=target.parent) as tmp, zipfile.ZipFile(archive) as z:
+        base = Path(tmp)
+        names = z.namelist()
+        check(len(names) == len(set(n.casefold() for n in names)), "duplicate archive paths")
+        for name in names:
+            p = Path(name)
+            check(not p.is_absolute() and ".." not in p.parts and p.as_posix()==name
+                  and chr(92) not in name and ":" not in name, "unsafe archive path")
+        z.extractall(base)
+        s = verify(base)
+        expected = {"MASTER_PROMPT.md", "STATE.json", "PROGRESS.md"}
+        expected.update(n for u in s["units"] for n in u["files"])
+        check(set(names) == expected, "unexpected bundle contents")
+        check((base/"PROGRESS.md").read_text(encoding="utf-8")==progress(s), "stale progress")
+        base.rename(target)
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("root",type=Path)
@@ -159,7 +194,17 @@ def main():
     b.add_argument("files",nargs="+")
     b.add_argument("--check",required=True)
     a.add_parser("bundle").add_argument("target",type=Path)
+    b=a.add_parser("restore")
+    b.add_argument("archive",type=Path)
+    b.add_argument("digest")
     x=p.parse_args()
+    with single_writer(x.root):
+        execute(x)
+
+
+def execute(x):
+    if x.action=="restore":
+        restore(x.archive,x.digest,x.root)
     if x.action=="init":
         init(x.root,x.master,x.first)
     elif x.action=="commit":
