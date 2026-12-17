@@ -1,0 +1,4 @@
+interface:
+  display_name: "IPO Success Pattern Lab"
+  short_description: "Study Indian IPO gains and 25-session retention"
+  default_prompt: "Use $ipo-success-pattern-lab to start a checkpointed Indian IPO study of 20% and 30% gains held for 25 sessions."

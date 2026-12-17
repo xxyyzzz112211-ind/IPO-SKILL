@@ -1,0 +1,70 @@
+[
+  {
+    "id": "0",
+    "board": "Mainboard",
+    "platform": "MAIN",
+    "stage": "prebook",
+    "scope": "full",
+    "split": "train",
+    "available_at": "2024-01-01T10:00:00+05:30",
+    "cutoff": "2024-02-01T10:00:00+05:30",
+    "resolved_at": "2024-04-01T10:00:00+05:30",
+    "train_end": "2024-05-01T10:00:00+05:30",
+    "label20": "F1",
+    "label30": "F2",
+    "flags": {
+      "example": false
+    }
+  },
+  {
+    "id": "1",
+    "board": "Mainboard",
+    "platform": "MAIN",
+    "stage": "prebook",
+    "scope": "full",
+    "split": "train",
+    "available_at": "2024-01-01T10:00:00+05:30",
+    "cutoff": "2024-02-01T10:00:00+05:30",
+    "resolved_at": "2024-04-01T10:00:00+05:30",
+    "train_end": "2024-05-01T10:00:00+05:30",
+    "label20": "S",
+    "label30": "F2",
+    "flags": {
+      "example": true
+    }
+  },
+  {
+    "id": "2",
+    "board": "Mainboard",
+    "platform": "MAIN",
+    "stage": "prebook",
+    "scope": "full",
+    "split": "train",
+    "available_at": "2024-01-01T10:00:00+05:30",
+    "cutoff": "2024-02-01T10:00:00+05:30",
+    "resolved_at": "2024-04-01T10:00:00+05:30",
+    "train_end": "2024-05-01T10:00:00+05:30",
+    "label20": "F1",
+    "label30": "F2",
+    "flags": {
+      "example": false
+    }
+  },
+  {
+    "id": "3",
+    "board": "Mainboard",
+    "platform": "MAIN",
+    "stage": "prebook",
+    "scope": "full",
+    "split": "train",
+    "available_at": "2024-01-01T10:00:00+05:30",
+    "cutoff": "2024-02-01T10:00:00+05:30",
+    "resolved_at": "2024-04-01T10:00:00+05:30",
+    "train_end": "2024-05-01T10:00:00+05:30",
+    "label20": "S",
+    "label30": "F2",
+    "flags": {
+      "example": false
+    }
+  }
+]

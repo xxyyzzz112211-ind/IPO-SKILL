@@ -1,0 +1,26 @@
+{
+  "name": "ipo-success-pattern-lab",
+  "version": "2.0.0",
+  "release_date": "2026-12-17",
+  "coverage": "All files other than assets/manifest.json",
+  "files": {
+    "SKILL.md": "347a8a08dee4bf2c82e07710b0e20d8e386fe3bb0cf3165233a7f0cf8a88a119",
+    "agents/openai.yaml": "05e5ca9f8349fc559539f1dd77af17cfa4f0acd6475eb0546c791b22da39c8ed",
+    "assets/column-contracts.json": "217fcb430ad94337b972ffb51e998807e7d79de81230084e7ca4f96e53bf8326",
+    "assets/project-instructions.md": "99e8ec05de319440ba3d277cfa62590adad46cbc182158e904b1f7c59400d9b4",
+    "assets/synthetic-financials.json": "b0f09deb9f4f739d71d94197b60d1eb6052c190f727386d050103b369311b9a4",
+    "assets/synthetic-flags.json": "f4a3749cc618ab6dff108e68cc0bd9541134fe931e22547487f3206f1754d3c3",
+    "assets/synthetic-peers.json": "d7d4dd0d8ef9779cdc97b366c07c1caf5869c9165e079330b1d26500de38eb6c",
+    "assets/synthetic-prices.json": "fe56b68fbc44022724f7ceb3fb6568d950aef4aae7cd25c31b55e9bdba1616a2",
+    "references/IPO_Master_Prompt_v2.md": "aed4b8e61e1a4355727dc0bd7cd479946fac50738e207431281770d165122de4",
+    "references/IPO_Run_Plan.md": "0175c1ceb897607e3574a7317b7083ede55caec497fd415859ddde6e8444f95e",
+    "references/execution.md": "7f67a0ef3258bb516ab809dff80f2fef67543c8f957509ab7a9bfb17a91db963",
+    "references/sources.md": "c0bf43b90329cf00f7603527fa822a282873502f1ff8d87999d16c85fa510854",
+    "scripts/checkpoint.py": "0983bb9538ebc6a273826ba45b576a388999d642fe21efbfecac1c577e0ee029",
+    "scripts/financials.py": "c7ba5c8436648b0b0cc36315726bda1231a6ec1cdebe9e28b9e45125352e10f4",
+    "scripts/outcomes.py": "f848e1c3e7b3f777b403c6ff75e348fbc84cd00ebde7e23096941aac785ce140",
+    "scripts/patterns.py": "bdae4da4be4ae586f738ec96245894333d9ecb16e28c6368c540a2b6b0fe0fbb",
+    "scripts/preflight.py": "5d2ab137a743ddda986a930951da6d6529556cfab72057147411d68759555df8",
+    "scripts/selftest.py": "414dab9379171a0db9714204fdd582b331df42fed21fd84d2dc2c2f1237d750e"
+  }
+}

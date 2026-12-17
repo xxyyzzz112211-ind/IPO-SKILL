@@ -1,0 +1,121 @@
+{
+  "subject": {
+    "industry": "cement",
+    "model": "integrated",
+    "segment": "bulk",
+    "stage": "mature",
+    "scope": "consolidated",
+    "accounting": "Ind_AS",
+    "lease_policy": "capitalized",
+    "period_kind": "FY",
+    "unit": "INR_cr",
+    "basis": "filed",
+    "id": "0",
+    "group": "0",
+    "family": "operating",
+    "period_end": "2024-03-31",
+    "available_at": "2024-06-01T10:00:00+05:30",
+    "scale": 120,
+    "direct": true,
+    "ratios": {
+      "fcf_margin": 0.0
+    },
+    "source": "synthetic"
+  },
+  "candidates": [
+    {
+      "industry": "cement",
+      "model": "integrated",
+      "segment": "bulk",
+      "stage": "mature",
+      "scope": "consolidated",
+      "accounting": "Ind_AS",
+      "lease_policy": "capitalized",
+      "period_kind": "FY",
+      "unit": "INR_cr",
+      "basis": "filed",
+      "id": "1",
+      "group": "1",
+      "family": "operating",
+      "period_end": "2024-03-31",
+      "available_at": "2024-06-01T10:00:00+05:30",
+      "scale": 120,
+      "direct": true,
+      "ratios": {
+        "fcf_margin": 0.01
+      },
+      "source": "synthetic"
+    },
+    {
+      "industry": "cement",
+      "model": "integrated",
+      "segment": "bulk",
+      "stage": "mature",
+      "scope": "consolidated",
+      "accounting": "Ind_AS",
+      "lease_policy": "capitalized",
+      "period_kind": "FY",
+      "unit": "INR_cr",
+      "basis": "filed",
+      "id": "2",
+      "group": "2",
+      "family": "operating",
+      "period_end": "2024-03-31",
+      "available_at": "2024-06-01T10:00:00+05:30",
+      "scale": 120,
+      "direct": true,
+      "ratios": {
+        "fcf_margin": 0.02
+      },
+      "source": "synthetic"
+    },
+    {
+      "industry": "cement",
+      "model": "integrated",
+      "segment": "bulk",
+      "stage": "mature",
+      "scope": "consolidated",
+      "accounting": "Ind_AS",
+      "lease_policy": "capitalized",
+      "period_kind": "FY",
+      "unit": "INR_cr",
+      "basis": "filed",
+      "id": "3",
+      "group": "3",
+      "family": "operating",
+      "period_end": "2024-03-31",
+      "available_at": "2024-06-01T10:00:00+05:30",
+      "scale": 120,
+      "direct": true,
+      "ratios": {
+        "fcf_margin": 0.03
+      },
+      "source": "synthetic"
+    },
+    {
+      "industry": "quick-commerce",
+      "model": "integrated",
+      "segment": "bulk",
+      "stage": "mature",
+      "scope": "consolidated",
+      "accounting": "Ind_AS",
+      "lease_policy": "capitalized",
+      "period_kind": "FY",
+      "unit": "INR_cr",
+      "basis": "filed",
+      "id": "4",
+      "group": "4",
+      "family": "operating",
+      "period_end": "2024-03-31",
+      "available_at": "2024-06-01T10:00:00+05:30",
+      "scale": 120,
+      "direct": true,
+      "ratios": {
+        "fcf_margin": 0.04
+      },
+      "source": "synthetic"
+    }
+  ],
+  "metric": "fcf_margin",
+  "cutoff": "2025-01-01T10:00:00+05:30"
+}

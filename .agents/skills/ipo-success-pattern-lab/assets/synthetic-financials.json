@@ -1,0 +1,49 @@
+{
+  "family": "operating",
+  "industry": "cement",
+  "period_kind": "FY",
+  "unit": "INR_cr",
+  "scope": "consolidated",
+  "reconciled": true,
+  "years": [
+    {
+      "fy": 2020,
+      "pat": 10,
+      "ebitda": 20,
+      "cfo": 8,
+      "cash_capex": 11,
+      "revenue": 100,
+      "receivables": 10,
+      "inventory": 10,
+      "cogs": 70,
+      "payables": 5,
+      "purchases": 50
+    },
+    {
+      "fy": 2021,
+      "pat": 10,
+      "ebitda": 20,
+      "cfo": 8,
+      "cash_capex": 11,
+      "revenue": 110,
+      "receivables": 10,
+      "inventory": 10,
+      "cogs": 70,
+      "payables": 5,
+      "purchases": 50
+    },
+    {
+      "fy": 2022,
+      "pat": 10,
+      "ebitda": 20,
+      "cfo": 8,
+      "cash_capex": 11,
+      "revenue": 121,
+      "receivables": 10,
+      "inventory": 10,
+      "cogs": 70,
+      "payables": 5,
+      "purchases": 50
+    }
+  ]
+}

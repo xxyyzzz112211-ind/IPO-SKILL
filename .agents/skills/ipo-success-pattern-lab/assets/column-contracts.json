@@ -1,0 +1,312 @@
+{
+  "version": "2.0",
+  "policy": [
+    "Use canonical offer IDs in normalized tables. The helper input id maps to offer_id.",
+    "Times are offset-aware ISO 8601. Price is INR per share. Amounts ending in _cr use INR crore.",
+    "_pct stores percentage points. Probabilities and rates use 0 to 1. Multiples use x.",
+    "Use explicit nulls and missing reasons. Preserve raw values. Keep one snapshot per cutoff time.",
+    "Reshape helper outcomes to long format with one row per threshold. Never sum overlapping success counts."
+  ],
+  "tables": {
+    "universe": {
+      "primary_key": [
+        "offer_id"
+      ],
+      "columns": [
+        "offer_id",
+        "isin",
+        "issuer",
+        "board",
+        "venue",
+        "series",
+        "listing_date",
+        "symbol",
+        "bse_code",
+        "bid_open",
+        "bid_close",
+        "allotment_date",
+        "issue_type",
+        "price_low",
+        "price_high",
+        "issue_price",
+        "discount",
+        "lot_size",
+        "fresh_cr",
+        "ofs_cr",
+        "post_shares",
+        "brlms",
+        "registrar",
+        "market_maker",
+        "regime_id",
+        "source_ref",
+        "eligibility",
+        "reason"
+      ]
+    },
+    "documents": {
+      "primary_key": [
+        "offer_id",
+        "doc_id"
+      ],
+      "columns": [
+        "offer_id",
+        "doc_id",
+        "version",
+        "form",
+        "filed_at",
+        "published_at",
+        "observed_at",
+        "file_sha256",
+        "url",
+        "pages",
+        "printed_page_map",
+        "text_quality",
+        "coverage"
+      ]
+    },
+    "delta": {
+      "primary_key": [
+        "offer_id",
+        "from_doc",
+        "to_doc",
+        "field",
+        "period",
+        "scope"
+      ],
+      "columns": [
+        "offer_id",
+        "from_doc",
+        "to_doc",
+        "field",
+        "period",
+        "scope",
+        "old_value",
+        "new_value",
+        "unit",
+        "abs_change",
+        "pct_change",
+        "materiality",
+        "explanation",
+        "from_page",
+        "to_page"
+      ]
+    },
+    "facts": {
+      "primary_key": [
+        "offer_id",
+        "snapshot",
+        "field",
+        "period",
+        "scope",
+        "source_ref"
+      ],
+      "columns": [
+        "offer_id",
+        "snapshot",
+        "field",
+        "period",
+        "scope",
+        "unit",
+        "raw",
+        "normalized",
+        "multiplier",
+        "published_at",
+        "observed_at",
+        "available_at",
+        "source_ref",
+        "page",
+        "table_name",
+        "row_name",
+        "confidence",
+        "check_status",
+        "missing_reason",
+        "formula",
+        "inputs"
+      ]
+    },
+    "peers": {
+      "primary_key": [
+        "offer_id",
+        "snapshot",
+        "peer_id",
+        "metric"
+      ],
+      "columns": [
+        "offer_id",
+        "snapshot",
+        "peer_id",
+        "metric",
+        "industry",
+        "model",
+        "stage",
+        "segment",
+        "scale",
+        "accounting",
+        "lease_policy",
+        "fiscal_end",
+        "source_ref",
+        "available_at",
+        "direct",
+        "included",
+        "exclusion_reason"
+      ]
+    },
+    "regimes": {
+      "primary_key": [
+        "regime_id"
+      ],
+      "columns": [
+        "regime_id",
+        "board",
+        "platform",
+        "publication_date",
+        "effective_from",
+        "effective_to",
+        "event_type",
+        "definition",
+        "scope",
+        "confidence",
+        "source_ref",
+        "supersedes"
+      ]
+    },
+    "paths": {
+      "primary_key": [
+        "offer_id",
+        "venue",
+        "session"
+      ],
+      "columns": [
+        "offer_id",
+        "venue",
+        "session",
+        "date",
+        "series",
+        "open",
+        "high",
+        "low",
+        "close",
+        "prev_close",
+        "volume",
+        "delivery_pct",
+        "factor_num",
+        "factor_den",
+        "action_ref",
+        "status",
+        "source_ref",
+        "provenance"
+      ]
+    },
+    "outcomes": {
+      "primary_key": [
+        "offer_id",
+        "threshold"
+      ],
+      "columns": [
+        "offer_id",
+        "threshold",
+        "as_of",
+        "open_pct",
+        "min_close_pct",
+        "min_low_pct",
+        "close25_pct",
+        "close40_pct",
+        "first_breach",
+        "breach_count",
+        "label",
+        "group",
+        "low_rule",
+        "close_rule",
+        "relaxed_rule",
+        "endpoint_rule",
+        "full_open_rule",
+        "after_listing_rule",
+        "no_trade_days",
+        "max_drawdown_pct",
+        "reason",
+        "source_ref"
+      ]
+    },
+    "pairs": {
+      "primary_key": [
+        "threshold",
+        "case_id",
+        "control_id"
+      ],
+      "columns": [
+        "threshold",
+        "case_id",
+        "control_id",
+        "pair_role",
+        "match_features",
+        "distance",
+        "date_gap",
+        "size_band",
+        "peer_check",
+        "venue",
+        "reused",
+        "reason"
+      ]
+    },
+    "lift": {
+      "primary_key": [
+        "board",
+        "platform",
+        "snapshot",
+        "target",
+        "threshold",
+        "rule_id"
+      ],
+      "columns": [
+        "board",
+        "platform",
+        "snapshot",
+        "target",
+        "threshold",
+        "rule_id",
+        "a",
+        "b",
+        "c",
+        "d",
+        "unknown",
+        "base_rate",
+        "conditional_rate",
+        "lift",
+        "lower95",
+        "upper95",
+        "p",
+        "q_bh",
+        "q_by",
+        "status"
+      ]
+    },
+    "ledger": {
+      "primary_key": [
+        "offer_id",
+        "snapshot",
+        "threshold",
+        "model_version"
+      ],
+      "columns": [
+        "offer_id",
+        "snapshot",
+        "threshold",
+        "model_version",
+        "recorded_at",
+        "basis",
+        "p_open",
+        "p_hold_given_open",
+        "p_joint",
+        "forecast_low",
+        "forecast_mid",
+        "forecast_high",
+        "actual_open_pct",
+        "actual_min_close_pct",
+        "first_breach",
+        "outcome",
+        "resolved_at",
+        "evidence_hash"
+      ]
+    }
+  }
+}
