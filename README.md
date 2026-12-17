@@ -37,3 +37,32 @@ python3 -B .agents/skills/ipo-success-pattern-lab/scripts/checkpoint.py recovere
 ```
 
 Only non-market setup artifacts are included here. Keep later journals, raw files, sealed rows, licensed data and private reviews in authorized storage with a separate backup. Check for a longer verified descendant before resuming from Git. Never commit credentials or private evidence. Auditor and Sentinel archives are absent, so their integration and regression suites remain untested.
+
+## Source review before the pilot
+
+The separate [daily report checker](tools/review_bhavcopy.py) reads locally authorized CM UDiFF files. It is an engineering aid for P0-SOURCES, outside the pinned skill. Only synthetic fixtures have been tested. Confirm actual exchange columns and conventions by reporting date before relying on it. The checker cannot certify calendars, coverage, price adjustments, trading rules, provenance or rights.
+
+Use a private folder with one JSON manifest per issue. Derive the session list from a separately verified venue calendar, including holidays and special sessions. Include one entry per expected date, starting with the listing date. Keep a date-only entry for a missing report. Do not remove a missing date. This abbreviated example uses fictional identifiers and a placeholder digest.
+
+```json
+{
+  "venue": "NSE",
+  "symbol": "FIXTURE",
+  "isin": "IN0000000000",
+  "listing": "2025-01-01",
+  "calendar_ref": "synthetic calendar reference",
+  "sessions": [
+    {"date": "2025-01-01", "file": "day1.zip", "sha256": "replace with reviewed file SHA-256", "locator": "exchange report URL or export ID"},
+    {"date": "2025-01-02"}
+  ]
+}
+```
+
+Run from the repository root. Only run the second command with a real local manifest.
+
+```sh
+python3 -B -m unittest discover -s tools
+python3 -B tools/review_bhavcopy.py ipo_study/raw/issue/manifest.json
+```
+
+Use CSV or a ZIP with one CSV under the manifest directory. The checker expects NSE or BSE in Src, CM in Sgmt and ISO dates in TradDt. It checks the recorded file hash, looks for one matching ISIN row per session and keeps ClsPric separate from LastPric. Review row numbers, missing data, changes in series, and previous-close breaks against the original files and action notices. An unsupported format or changed identifier requires manual reconciliation. Exit 2 indicates flagged rows or fewer than 25 listed dates. Exit 0 only confirms these structural checks. The tool emits no labels and never advances the journal. Keep reports and raw inputs out of Git.
