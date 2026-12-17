@@ -1,0 +1,40 @@
+{
+  "id": "P0-LOCK",
+  "step": "Lock study design only",
+  "schema": 1,
+  "study_id": "IN-IPO-20261217-172408-v2",
+  "date_ist": "2026-12-17",
+  "sources": [
+    "MASTER_PROMPT.md sections 0\u201313",
+    "units/P0-SETUP.json",
+    "units/P0-BUILD.json"
+  ],
+  "artifacts": {
+    "PREREGISTRATION.md": "8eda7c26330251ea75726df235c13a6b47615407332d7dd2b492b3a4b1b84ec8",
+    "design.json": "0cff78e533596a24712f8039c9f7e62f4a857cb1f075f8b650140d62138192b0",
+    "feature_dictionary.csv": "206d39a344d38ce7e98e3349972c5ac77667471d2a5ef15c98d75a7c56786df8",
+    "regime_register.csv": "ca5a33c46a47bd79783a7340e11a27eaa889c0f885ae9bc7cf030ccdf97d08bb",
+    "units/P0-source-checklist.md": "3a7d64397fb2a6390c1d06cbfad4303946fcf3aa5605f094d67cbb6a314856b7"
+  },
+  "expected_observed": {
+    "feature_rows": [
+      192,
+      192
+    ],
+    "primary": [
+      7,
+      7
+    ],
+    "rule_seeds": [
+      17,
+      17
+    ],
+    "planned_tests": [
+      234,
+      234
+    ]
+  },
+  "review": "Compared master hash and first start to state. Checked the quarter cutoffs, 200 combined SME target and day 1 through 25 rule against the master. No market labels or probabilities examined.",
+  "open": "All 17 rule seeds unresolved. Proxy denied. No last session or population certified.",
+  "next": "P0-SOURCES"
+}

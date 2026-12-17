@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "created": "2026-12-17T17:24:08+05:30",
+  "first": "P0-SETUP",
+  "next": "P0-SOURCES",
+  "master": {
+    "sha256": "aed4b8e61e1a4355727dc0bd7cd479946fac50738e207431281770d165122de4",
+    "bytes": 60291
+  },
+  "units": [
+    {
+      "id": "P0-SETUP",
+      "at": "2026-12-17T17:24:54+05:30",
+      "status": "DONE_VERIFIED",
+      "files": {
+        "units/P0-SETUP.json": {
+          "sha256": "8f172eaacd0d57d63a857b272c6d6086d89d61613dc6f90799ea52ce03e5d442",
+          "bytes": 2102
+        },
+        "units/P0-routes-20261217.csv": {
+          "sha256": "c802f47ad73623b6d11ac3e7e05b3a66f9cbc154c2c013441c6ed7f3de00e7ef",
+          "bytes": 1926,
+          "rows": 13
+        }
+      },
+      "check": "Baseline verified, initial restore passed. All 13 official routes blocked by proxy. No venue certified.",
+      "next": "P0-BUILD"
+    },
+    {
+      "id": "P0-BUILD",
+      "at": "2026-12-17T17:30:00+05:30",
+      "status": "DONE_VERIFIED",
+      "files": {
+        "units/P0-BUILD.json": {
+          "sha256": "9b05a9d33e65c6004db296c3e3ba3676503f7541ff2d5a9961b054d86c35c33e",
+          "bytes": 1094
+        },
+        "units/P0-preflight.json": {
+          "sha256": "543a575449cea62e4114baeecdaf528f5f7bbbd97522c52e5c8dd2c019649477",
+          "bytes": 406
+        }
+      },
+      "check": "Clean ZIP, 63 synthetic tests and 5 CLI examples passed. Code pinned to f1f7ca2.",
+      "next": "P0-LOCK"
+    },
+    {
+      "id": "P0-LOCK",
+      "at": "2026-12-17T17:32:27+05:30",
+      "status": "DONE_VERIFIED",
+      "files": {
+        "PREREGISTRATION.md": {
+          "sha256": "8eda7c26330251ea75726df235c13a6b47615407332d7dd2b492b3a4b1b84ec8",
+          "bytes": 7018
+        },
+        "design.json": {
+          "sha256": "0cff78e533596a24712f8039c9f7e62f4a857cb1f075f8b650140d62138192b0",
+          "bytes": 1974
+        },
+        "feature_dictionary.csv": {
+          "sha256": "206d39a344d38ce7e98e3349972c5ac77667471d2a5ef15c98d75a7c56786df8",
+          "bytes": 30214,
+          "rows": 192
+        },
+        "regime_register.csv": {
+          "sha256": "ca5a33c46a47bd79783a7340e11a27eaa889c0f885ae9bc7cf030ccdf97d08bb",
+          "bytes": 2412,
+          "rows": 17
+        },
+        "units/P0-source-checklist.md": {
+          "sha256": "3a7d64397fb2a6390c1d06cbfad4303946fcf3aa5605f094d67cbb6a314856b7",
+          "bytes": 1907
+        },
+        "units/P0-LOCK.json": {
+          "sha256": "8bf3a8d5fe9f6ff81ff7c616ca21bcc435e410ba465bad82027ee70fdec23817",
+          "bytes": 1303
+        }
+      },
+      "check": "Design only. Seven primary features, 234 planned tests, 17 unverified rule seeds. No data accepted.",
+      "next": "P0-SOURCES"
+    }
+  ]
+}

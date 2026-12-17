@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+# Only reviewed, non-market setup artifacts belong in Git.
+ipo_study/*
+!ipo_study/MASTER_PROMPT.md
+!ipo_study/PREREGISTRATION.md
+!ipo_study/design.json
+!ipo_study/feature_dictionary.csv
+!ipo_study/regime_register.csv
+!ipo_study/units/
+ipo_study/units/*
+!ipo_study/units/P0-*
+!ipo_study/STATE.json
+!ipo_study/PROGRESS.md

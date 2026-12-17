@@ -1,0 +1,36 @@
+{
+  "id": "P0-BUILD",
+  "schema": 1,
+  "step": "Development software verification",
+  "next": "P0-LOCK",
+  "source_commit": "f1f7ca200160cfbefb5c03f1ececb608fde9024d",
+  "date_ist": "2026-12-17",
+  "inputs": {
+    "releases/ipo-success-pattern-lab-v2.1.0-dev.1.zip": "d915518be837e1c2e056cd1378d12f7d88f79da867b46eca3934a896fddc0aad"
+  },
+  "code_locator": "https://github.com/xxyyzzz112211-ind/IPO-SKILL/tree/f1f7ca200160cfbefb5c03f1ececb608fde9024d",
+  "expected_observed": {
+    "manifest_members": [
+      25,
+      25
+    ],
+    "synthetic_tests": [
+      63,
+      63
+    ],
+    "cli_examples": [
+      5,
+      5
+    ]
+  },
+  "evidence": "tools/package.py checked each member and reran examples in two new directories. The mainboard and combined SME synthetic counts were independently checked against 220-20 = 200 per board and 30% x 200 = 60 test per board without ties. No fixture included in study outputs.",
+  "open": [
+    "source certification",
+    "venue cutoff",
+    "population lock",
+    "pilot",
+    "market study",
+    "upstream integrations",
+    "model validation"
+  ]
+}

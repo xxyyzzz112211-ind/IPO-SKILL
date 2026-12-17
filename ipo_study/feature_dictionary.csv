@@ -1,0 +1,193 @@
+field,family,stage,unit,transformation_or_basis,eligible,direction,evidence,cutoff,missing,family_status
+peer_pe_premium,valuation,prebook+final,fraction,issuer PE / peer median PE minus 1,profitable operating with >=3 peers,lower,primary filing,public by snapshot,null with reason,primary
+peer_cfo_pat_3y_rank,cash,prebook+final,rank,peer midrank of sum CFO / positive sum PAT,operating with >=5 peers,higher,primary filing,public by snapshot,null with reason,primary
+peer_revenue_cagr_rank,growth,prebook+final,rank,peer midrank of two-year revenue CAGR,positive operating with >=5 peers,higher,primary filing,public by snapshot,null with reason,primary
+capex_use,objects,prebook+final,fraction,verified productive capex / positive net fresh proceeds,fresh capital,higher,primary filing,public by snapshot,null with reason,primary
+float_fraction,float,prebook+final,fraction,unrestricted tradable shares / diluted post shares,all,lower,primary filing,public by snapshot,null with reason,primary
+qib_ex_anchor_final,demand,final,x,valid QIB ex-anchor bids / corresponding shares offered,applicable QIB book,higher,consolidated official,public by snapshot,null with reason,primary
+index_return_21,market,prebook+final,fraction,prior close / close 21 sessions earlier minus 1,verified board benchmark,higher,index provider,public by snapshot,null with reason,primary
+snii_day1,demand,inbook+final,x,valid bids / like category shares offered,eligible category,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+bnii_day1,demand,inbook+final,x,valid bids / like category shares offered,eligible category,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+individual_day1,demand,inbook+final,x,valid bids / like category shares offered,eligible category,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+employee_day1,demand,inbook+final,x,valid bids / like category shares offered,eligible category,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+total_day1,demand,inbook+final,x,valid bids / like category shares offered,eligible category,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+qib_ex_anchor_day1,demand,inbook+final,x,valid bids / like category shares offered,eligible category,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+applications_day1,demand,inbook+final,count,verified aggregate,all,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+withdrawals_day1,demand,inbook+final,count,verified aggregate,all,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+mean_bid_day1,demand,inbook+final,shares,valid bids / valid applications,all,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+snii_day2,demand,inbook+final,x,valid bids / like category shares offered,eligible category,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+bnii_day2,demand,inbook+final,x,valid bids / like category shares offered,eligible category,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+individual_day2,demand,inbook+final,x,valid bids / like category shares offered,eligible category,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+employee_day2,demand,inbook+final,x,valid bids / like category shares offered,eligible category,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+total_day2,demand,inbook+final,x,valid bids / like category shares offered,eligible category,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+qib_ex_anchor_day2,demand,inbook+final,x,valid bids / like category shares offered,eligible category,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+applications_day2,demand,inbook+final,count,verified aggregate,all,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+withdrawals_day2,demand,inbook+final,count,verified aggregate,all,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+mean_bid_day2,demand,inbook+final,shares,valid bids / valid applications,all,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+snii_final,demand,final,x,valid bids / like category shares offered,eligible category,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+bnii_final,demand,final,x,valid bids / like category shares offered,eligible category,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+individual_final,demand,final,x,valid bids / like category shares offered,eligible category,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+employee_final,demand,final,x,valid bids / like category shares offered,eligible category,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+total_final,demand,final,x,valid bids / like category shares offered,eligible category,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+applications_final,demand,final,count,verified aggregate,all,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+withdrawals_final,demand,final,count,verified aggregate,all,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+mean_bid_final,demand,final,shares,valid bids / valid applications,all,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+momentum,demand,final,fraction,change in category bids / prior bids,all,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+bid_concentration,demand,final,fraction,top accounts / valid category quantity,all,two-sided,consolidated official,public by snapshot,null with reason,exploratory
+fresh,structure,prebook+final,INR_cr,snapshot offer terms,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+ofs,structure,prebook+final,INR_cr,snapshot offer terms,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+issue_size,structure,prebook+final,INR_cr,snapshot offer terms,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+market_cap,structure,prebook+final,INR_cr,snapshot offer terms,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+free_float_value,structure,prebook+final,INR_cr,snapshot offer terms,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+pre_ipo_placement,structure,prebook+final,INR_cr,snapshot offer terms,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+fresh_shares,structure,prebook+final,shares,verified offer quantities,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+ofs_shares,structure,prebook+final,shares,verified offer quantities,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+post_shares,structure,prebook+final,shares,verified offer quantities,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+locked_shares,structure,prebook+final,shares,verified offer quantities,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+tradable_shares,structure,prebook+final,shares,verified offer quantities,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+promoter_pre,structure,prebook+final,fraction,shares / corresponding outstanding shares,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+promoter_post,structure,prebook+final,fraction,shares / corresponding outstanding shares,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+dilution,structure,prebook+final,fraction,shares / corresponding outstanding shares,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+ofs_share,structure,prebook+final,fraction,OFS / gross offer,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+largest_seller_exit,structure,prebook+final,fraction,sold / previous holding,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+discount,structure,prebook+final,INR_per_share,price and acquisition terms,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+acquisition_cost_gap,structure,prebook+final,INR_per_share,price and acquisition terms,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+price_revision,structure,prebook+final,INR_per_share,price and acquisition terms,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+pricing_method,structure,prebook+final,category,filing evidence,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+pe,valuation,prebook+final,x,price or EV / corresponding positive denominator,method appropriate to business,two-sided,primary filing,public by snapshot,null with reason,exploratory
+pb,valuation,prebook+final,x,price or EV / corresponding positive denominator,method appropriate to business,two-sided,primary filing,public by snapshot,null with reason,exploratory
+ev_ebitda,valuation,prebook+final,x,price or EV / corresponding positive denominator,method appropriate to business,two-sided,primary filing,public by snapshot,null with reason,exploratory
+ev_ebit,valuation,prebook+final,x,price or EV / corresponding positive denominator,method appropriate to business,two-sided,primary filing,public by snapshot,null with reason,exploratory
+ev_sales,valuation,prebook+final,x,price or EV / corresponding positive denominator,method appropriate to business,two-sided,primary filing,public by snapshot,null with reason,exploratory
+ps,valuation,prebook+final,x,price or EV / corresponding positive denominator,method appropriate to business,two-sided,primary filing,public by snapshot,null with reason,exploratory
+peer_median,valuation,prebook+final,x,price or EV / corresponding positive denominator,method appropriate to business,two-sided,primary filing,public by snapshot,null with reason,exploratory
+industry_multiple,valuation,prebook+final,x,price or EV / corresponding positive denominator,method appropriate to business,two-sided,primary filing,public by snapshot,null with reason,exploratory
+headroom,valuation,prebook+final,fraction,scenario relative to reference price,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+implied_growth,valuation,prebook+final,fraction,scenario relative to reference price,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+direct_peers,valuation,prebook+final,count,admitted peers,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+revenue,growth,prebook+final,INR_cr,audited comparable FY,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+ebitda,growth,prebook+final,INR_cr,audited comparable FY,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+ebit,growth,prebook+final,INR_cr,audited comparable FY,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+pat,growth,prebook+final,INR_cr,audited comparable FY,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+eps,growth,prebook+final,INR_per_share,attributable earnings / diluted shares,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+revenue_cagr,growth,prebook+final,fraction,positive endpoint CAGR across two years,positive bases,two-sided,primary filing,public by snapshot,null with reason,exploratory
+ebitda_cagr,growth,prebook+final,fraction,positive endpoint CAGR across two years,positive bases,two-sided,primary filing,public by snapshot,null with reason,exploratory
+pat_cagr,growth,prebook+final,fraction,positive endpoint CAGR across two years,positive bases,two-sided,primary filing,public by snapshot,null with reason,exploratory
+eps_cagr,growth,prebook+final,fraction,positive endpoint CAGR across two years,positive bases,two-sided,primary filing,public by snapshot,null with reason,exploratory
+gross_margin,growth,prebook+final,fraction,corresponding numerator / operating revenue,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+ebitda_margin,growth,prebook+final,fraction,corresponding numerator / operating revenue,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+ebit_margin,growth,prebook+final,fraction,corresponding numerator / operating revenue,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+pat_margin,growth,prebook+final,fraction,corresponding numerator / operating revenue,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+cfo_margin,growth,prebook+final,fraction,corresponding numerator / operating revenue,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+fcf_margin,growth,prebook+final,fraction,corresponding numerator / operating revenue,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+roe,growth,prebook+final,fraction,matching earnings / average capital per section 5,applicable business,two-sided,primary filing,public by snapshot,null with reason,exploratory
+roa,growth,prebook+final,fraction,matching earnings / average capital per section 5,applicable business,two-sided,primary filing,public by snapshot,null with reason,exploratory
+roce,growth,prebook+final,fraction,matching earnings / average capital per section 5,applicable business,two-sided,primary filing,public by snapshot,null with reason,exploratory
+roic,growth,prebook+final,fraction,matching earnings / average capital per section 5,applicable business,two-sided,primary filing,public by snapshot,null with reason,exploratory
+reinvestment_rate,growth,prebook+final,fraction,matching earnings / average capital per section 5,applicable business,two-sided,primary filing,public by snapshot,null with reason,exploratory
+gross_debt,leverage,prebook+final,INR_cr,filing bridge by maturity,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+net_debt,leverage,prebook+final,INR_cr,filing bridge by maturity,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+short_term_refinancing,leverage,prebook+final,INR_cr,filing bridge by maturity,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+contingencies,leverage,prebook+final,INR_cr,filing bridge by maturity,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+repayment,leverage,prebook+final,INR_cr,filing bridge by maturity,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+debt_equity,leverage,prebook+final,x,positive common equity,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+proforma_debt_equity,leverage,prebook+final,x,positive common equity,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+net_debt_equity,leverage,prebook+final,x,positive common equity,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+current_ratio,leverage,prebook+final,x,current liabilities,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+quick_ratio,leverage,prebook+final,x,current liabilities,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+cash_ratio,leverage,prebook+final,x,current liabilities,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+interest_cover,leverage,prebook+final,x,EBIT / finance cost,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+dscr,leverage,prebook+final,x,cash available / debt service,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+cfo,cash,prebook+final,INR_cr,reported FY or section 5 bridge,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+cfi,cash,prebook+final,INR_cr,reported FY or section 5 bridge,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+cff,cash,prebook+final,INR_cr,reported FY or section 5 bridge,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+cash_capex,cash,prebook+final,INR_cr,reported FY or section 5 bridge,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+fcf,cash,prebook+final,INR_cr,reported FY or section 5 bridge,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+other_income,cash,prebook+final,INR_cr,reported FY or section 5 bridge,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+inventory,cash,prebook+final,INR_cr,reported FY or section 5 bridge,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+receivables,cash,prebook+final,INR_cr,reported FY or section 5 bridge,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+supplier_finance,cash,prebook+final,INR_cr,reported FY or section 5 bridge,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+dso,cash,prebook+final,days,365-day averages per section 5,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+dio,cash,prebook+final,days,365-day averages per section 5,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+dpo,cash,prebook+final,days,365-day averages per section 5,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+ccc_days,cash,prebook+final,days,365-day averages per section 5,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+cfo_pat_3y,cash,prebook+final,fraction,CFO sum / corresponding positive three-year total,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+cfo_ebitda_3y,cash,prebook+final,fraction,CFO sum / corresponding positive three-year total,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+inventory_growth,cash,prebook+final,fraction,annual change / positive prior balance,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+receivables_growth,cash,prebook+final,fraction,annual change / positive prior balance,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+accruals,cash,prebook+final,fraction,PAT less CFO / average assets,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+capex_intensity,cash,prebook+final,fraction,capex / sales,operating,two-sided,primary filing,public by snapshot,null with reason,exploratory
+seasonality,cash,prebook+final,category,comparable seasonal periods,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+net_fresh,objects,prebook+final,INR_cr,net fresh cash bridge,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+issuer_expenses,objects,prebook+final,INR_cr,net fresh cash bridge,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+working_capital,objects,prebook+final,INR_cr,net fresh cash bridge,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+acquisition,objects,prebook+final,INR_cr,net fresh cash bridge,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+capex,objects,prebook+final,INR_cr,net fresh cash bridge,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+general_purpose,objects,prebook+final,INR_cr,net fresh cash bridge,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+specificity,objects,prebook+final,ordinal,0 generic to 3 supported per section 5,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+approval,objects,prebook+final,category,documented evidence,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+deployment_date,objects,prebook+final,category,documented evidence,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+quotation,objects,prebook+final,category,documented evidence,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+industry,business,prebook+final,category,sector route in section 4,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+subindustry,business,prebook+final,category,sector route in section 4,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+segment,business,prebook+final,category,sector route in section 4,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+model,business,prebook+final,category,sector route in section 4,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+stage,business,prebook+final,category,sector route in section 4,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+inventory_ownership,business,prebook+final,category,sector route in section 4,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+lease_policy,business,prebook+final,category,sector route in section 4,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+sector_kpi_basis,business,prebook+final,category,sector route in section 4,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+competition,business,prebook+final,category,sector route in section 4,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+barriers,business,prebook+final,category,sector route in section 4,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+operating_history,business,prebook+final,years,commenced operations to snapshot,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+firm_orders_to_sales,business,prebook+final,x,comparable annual sales,contracting,two-sided,primary filing,public by snapshot,null with reason,exploratory
+book_to_bill,business,prebook+final,x,comparable annual sales,contracting,two-sided,primary filing,public by snapshot,null with reason,exploratory
+customer_top1,business,prebook+final,fraction,corresponding total sales or purchases,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+customer_top10,business,prebook+final,fraction,corresponding total sales or purchases,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+supplier_top1,business,prebook+final,fraction,corresponding total sales or purchases,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+exports,business,prebook+final,fraction,corresponding total sales or purchases,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+government,business,prebook+final,fraction,corresponding total sales or purchases,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+related_sales,business,prebook+final,fraction,corresponding total sales or purchases,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+related_purchases,business,prebook+final,fraction,corresponding total sales or purchases,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+utilization,business,prebook+final,fraction,production / comparable capacity,manufacturing,two-sided,primary filing,public by snapshot,null with reason,exploratory
+audit_opinion,governance,prebook+final,category,dated disclosure or explicit unavailable,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+caro,governance,prebook+final,category,dated disclosure or explicit unavailable,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+emphasis,governance,prebook+final,category,dated disclosure or explicit unavailable,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+auditor_change,governance,prebook+final,category,dated disclosure or explicit unavailable,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+management_turnover,governance,prebook+final,category,dated disclosure or explicit unavailable,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+promoter_history,governance,prebook+final,category,dated disclosure or explicit unavailable,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+pledge,governance,prebook+final,category,dated disclosure or explicit unavailable,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+litigation,governance,prebook+final,category,dated disclosure or explicit unavailable,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+related_parties,governance,prebook+final,category,dated disclosure or explicit unavailable,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+pre_ipo_transfer,governance,prebook+final,category,dated disclosure or explicit unavailable,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+material_draft_change,governance,prebook+final,category,dated disclosure or explicit unavailable,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+management_pay,governance,prebook+final,INR_cr,filed amount,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+brlm_history20,intermediaries,prebook+final,fraction,strictly earlier resolved unique offers by threshold,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+brlm_history30,intermediaries,prebook+final,fraction,strictly earlier resolved unique offers by threshold,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+maker_history20,intermediaries,prebook+final,fraction,strictly earlier resolved unique offers by threshold,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+maker_history30,intermediaries,prebook+final,fraction,strictly earlier resolved unique offers by threshold,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+anchor_amount,anchors,final,INR_cr,verified allocation,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+anchor_shares,anchors,final,shares,verified allocation,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+anchor_count,anchors,final,count,distinct allottee count,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+anchor_concentration,anchors,final,fraction,allocated / all anchor shares,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+domestic_funds,anchors,final,fraction,allocated / all anchor shares,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+insurers,anchors,final,fraction,allocated / all anchor shares,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+anchor_unlock,anchors,final,date,verified dated rule,all,two-sided,primary filing,public by snapshot,null with reason,exploratory
+nifty50_return21,market,prebook+final,fraction,known earlier data only,all,two-sided,official exchange,public by snapshot,null with reason,exploratory
+breadth,market,prebook+final,fraction,known earlier data only,all,two-sided,official exchange,public by snapshot,null with reason,exploratory
+prior10_below_issue,market,prebook+final,fraction,known earlier data only,all,two-sided,official exchange,public by snapshot,null with reason,exploratory
+trailing60_s20,market,prebook+final,fraction,known earlier data only,all,two-sided,official exchange,public by snapshot,null with reason,exploratory
+trailing60_s30,market,prebook+final,fraction,known earlier data only,all,two-sided,official exchange,public by snapshot,null with reason,exploratory
+crowding,market,prebook+final,count,known announced offerings,all,two-sided,official exchange,public by snapshot,null with reason,exploratory
+india_vix,market,prebook+final,index,prior available close,all,two-sided,index provider,public by snapshot,null with reason,exploratory
+regime,market,prebook+final,category,training terciles or calendar,all,two-sided,official exchange,public by snapshot,null with reason,exploratory
+season,market,prebook+final,category,training terciles or calendar,all,two-sided,official exchange,public by snapshot,null with reason,exploratory
+platform,microstructure,prebook+final,category,dated venue rules,SME,two-sided,primary filing,public by snapshot,null with reason,exploratory
+preopen_controls,microstructure,prebook+final,category,dated venue rules,SME,two-sided,primary filing,public by snapshot,null with reason,exploratory
+transfer_rules,microstructure,prebook+final,category,dated venue rules,SME,two-sided,primary filing,public by snapshot,null with reason,exploratory
+risk_rules,microstructure,prebook+final,category,dated venue rules,SME,two-sided,primary filing,public by snapshot,null with reason,exploratory
+minimum_lots,microstructure,prebook+final,lots,tradable share or minimum ticket / lot,SME,two-sided,primary filing,public by snapshot,null with reason,exploratory
+tradable_lots,microstructure,prebook+final,lots,tradable share or minimum ticket / lot,SME,two-sided,primary filing,public by snapshot,null with reason,exploratory
+minimum_ticket,microstructure,prebook+final,INR,known ticket at decision price,SME,two-sided,primary filing,public by snapshot,null with reason,exploratory
+lot_size,microstructure,prebook+final,shares,filed terms,SME,two-sided,primary filing,public by snapshot,null with reason,exploratory
+maker_reservation,microstructure,prebook+final,shares,filed terms,SME,two-sided,primary filing,public by snapshot,null with reason,exploratory
+spread,microstructure,prebook+final,bps,only evidenced prior spread,SME,two-sided,primary filing,public by snapshot,null with reason,exploratory

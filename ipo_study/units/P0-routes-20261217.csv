@@ -1,0 +1,14 @@
+observed_at,route,url,http,result,next_step
+2026-12-17T17:24:31+05:30,filings,https://www.sebi.gov.in/filings/public-issues.html,403,proxy denied,review access or use verified files
+2026-12-17T17:24:31+05:30,issue_history,https://data.nseindia.com/primary-market,403,proxy denied,review access or use verified files
+2026-12-17T17:24:31+05:30,nse_issues,https://www.nseindia.com/market-data/all-upcoming-issues-ipo,403,proxy denied,review access or use verified files
+2026-12-17T17:24:31+05:30,cm_udiff_and_sme,https://www.nseindia.com/all-reports,403,proxy denied,review access or use verified files
+2026-12-17T17:24:31+05:30,nse_calendar,https://www.nseindia.com/resources/exchange-communication-holidays,403,proxy denied,review access or use verified files
+2026-12-17T17:24:31+05:30,nse_actions,https://www.nseindia.com/companies-listing/corporate-filings-actions,403,proxy denied,review access or use verified files
+2026-12-17T17:24:31+05:30,nse_bids,https://nsearchives.nseindia.com/content/circulars/IPO68604.pdf,403,proxy denied,review access or use verified files
+2026-12-17T17:24:31+05:30,nse_auction,https://nsearchives.nseindia.com/content/circulars/CMTR69388.pdf,403,proxy denied,review access or use verified files
+2026-12-17T17:24:31+05:30,bse_history,https://www.bseindia.com/markets/MarketInfo/BhavCopy.aspx,403,proxy denied,review access or use verified files
+2026-12-17T17:24:31+05:30,bse_notices,https://www.bseindia.com/markets/MarketInfo/NoticesCirculars.aspx,403,proxy denied,review access or use verified files
+2026-12-17T17:24:31+05:30,bse_sme,https://www.bsesme.com/,403,proxy denied,review access or use verified files
+2026-12-17T17:24:31+05:30,indices,https://www.niftyindices.com/,403,proxy denied,review access or use verified files
+2026-12-17T17:24:31+05:30,sebi_advisory,https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797420314167.pdf,403,proxy denied,review access or use verified files

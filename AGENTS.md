@@ -1,0 +1,3 @@
+# IPO research project
+
+When I write **Resume the task**, continue this project's Indian IPO study. Use the ipo-success-pattern-lab workflow. Find ipo_study/STATE.json and the matching MASTER_PROMPT.md. Use the bundled checkpoint script's status command or equivalent verification before changing anything. Follow the saved design and the first unverified unit. Recheck the last source, restore any interrupted unit from inputs and avoid duplicating verified work. Preserve the original as-of date. If no verified state is accessible, ask for the newest checkpoint. Never restart automatically. Continue within current permissions and data access. Keep both 20% and 30% thresholds and the 25-session rule. Return research only, with no broker actions or grey-market inputs.

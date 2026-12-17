@@ -1,0 +1,61 @@
+{
+  "id": "P0-SETUP",
+  "schema": 1,
+  "step": "Local capability and input audit only",
+  "study_id": "IN-IPO-20261217-172408-v2",
+  "first_start_ist": "2026-12-17T17:24:08+05:30",
+  "timezone": "Asia/Kolkata",
+  "mode": "BUILD_AND_STUDY",
+  "last_completed_session": null,
+  "as_of_policy": "Verify the last completed segment sessions at or before the original first_start_ist using official calendars and reports. Record determinations in P0-SOURCES before sampling. Never roll the clock forward.",
+  "inputs": {
+    "IPO_Master_Prompt_v2.md": "aed4b8e61e1a4355727dc0bd7cd479946fac50738e207431281770d165122de4",
+    "IPO_Run_Plan.md": "0175c1ceb897607e3574a7317b7083ede55caec497fd415859ddde6e8444f95e",
+    "ipo-success-pattern-lab-v2.0.zip": "9c046413403a03b2a98bd30febf8037fb4c2434e14d9f3eaf67990a0ddb42fe1"
+  },
+  "original_release_commit": "9945233c83f37b61d2c5a9c374fef32701c89341",
+  "absent": [
+    "primary-issue-auditor_2.zip",
+    "primary-market-sentinel_2.zip",
+    "earlier memo",
+    "verified market files",
+    "licensed connector"
+  ],
+  "checks": {
+    "archive_entries": [
+      19,
+      19
+    ],
+    "baseline_tests": [
+      35,
+      35
+    ],
+    "source_routes_expected_observed": [
+      13,
+      13
+    ],
+    "certified_routes": 0
+  },
+  "sources": [
+    "P0-routes-20261217.csv",
+    "original ZIP",
+    "separate master and run plan"
+  ],
+  "review": "Matched each original member and both text attachments. Verified restored master byte-for-byte. Independent curl to NSE reports also returned proxy 403. No data rights or venue coverage established. Retry when access changes or verified extracts arrive.",
+  "initial_restore_sha256": "1e0d08d4fe02ae102374888bedcac2819ed20b7df1ec36115ad0ee341086bae1",
+  "runtime": {
+    "Python": "3.12.14",
+    "pdftotext": "25.03.0",
+    "tesseract": "5.5.0",
+    "soffice": "26.8.0.0.alpha0",
+    "scipy": "1.17.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "sklearn": "1.8.0",
+    "openpyxl": "3.1.5",
+    "statsmodels": null,
+    "free_GB": 64.13,
+    "optional_tools": "version checks only"
+  },
+  "next": "P0-BUILD"
+}

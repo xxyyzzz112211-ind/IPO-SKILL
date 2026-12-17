@@ -1,0 +1,21 @@
+{
+  "package_version": "2.1.0-dev.1",
+  "python": "3.12.14",
+  "verified_files": 25,
+  "errors": [],
+  "optional_tools": {
+    "pdftotext": true,
+    "tesseract": true,
+    "libreoffice": true
+  },
+  "network_checked": false,
+  "persistence_checked": false,
+  "empirical_model_included": false,
+  "free_GB": 64.13,
+  "tests": [
+    "Ran 63 tests in 0.095s",
+    "",
+    "OK"
+  ],
+  "offline_ready": true
+}
