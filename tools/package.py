@@ -11,8 +11,8 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / ".agents/skills/ipo-success-pattern-lab"
 MANIFEST = SKILL/"assets/manifest.json"
-VERSION = "2.1.0-dev.1"
-ZIP = ROOT/"releases"/f"{SKILL.name}-v{VERSION}.zip"
+VERSION = "2.2.0"
+ZIP = ROOT/"releases"/f"{SKILL.name}-mainboard-v{VERSION}.zip"
 
 
 def check(ok, message):
@@ -39,7 +39,7 @@ def contents():
 
 def build():
     files = contents()
-    manifest = dict(name=SKILL.name,version=VERSION,release_date="2026-12-17",
+    manifest = dict(name=SKILL.name,version=VERSION,release_date="2026-12-20",
                     coverage="All files other than assets/manifest.json",
                     files={k:sha(v) for k,v in sorted(files.items())})
     files["assets/manifest.json"] = (json.dumps(manifest,indent=2)+"\n").encode()
@@ -67,7 +67,22 @@ def exercise(files, archive, tmp):
     check(json.loads(run("financials","peers","assets/synthetic-peers.json"))["median"]==0.02,"peers")
     check(len(json.loads(run("patterns","assets/synthetic-flags.json")))==6,"flags")
     check(json.loads(run("filings","assets/synthetic-filings.json"))["delta"][0]["change"]=="10.00","filings")
-    print("Verified all five synthetic CLI examples")
+    run("mainboard","assets/synthetic-mainboard.json",tmp/"review")
+    reviewed=json.loads((tmp/"review/review.json").read_text())["issues"][0]
+    check(reviewed["band"]["high"]["price30"]==130 and reviewed["probabilities"] is None,"review")
+    snap=json.loads((skill/"assets/synthetic-nse.json").read_text())
+    for name,v in (("list",[snap["summary"]]),("detail",snap["detail"])):
+        (tmp/name).write_text(json.dumps(v))
+    check(json.loads(run("nse_offer",tmp/"list",tmp/"detail","SYNTH"))["lot"]==10,"adapter")
+    project=tmp/"study"
+    run("checkpoint",project,"init",skill/"references/IPO_Master_Prompt_v2.md","TEST")
+    (project/"sample.txt").write_text("synthetic")
+    run("checkpoint",project,"commit","TEST","NEXT","sample.txt","--check","Synthetic test")
+    backup=tmp/"sample.zip"
+    run("checkpoint",project,"bundle",backup)
+    run("checkpoint",tmp/"recovered","restore",backup,sha(backup.read_bytes()))
+    check((tmp/"recovered/sample.txt").read_text()=="synthetic","restore")
+    print("Verified seven synthetic CLI examples and restored a checkpoint")
 
 
 if __name__=="__main__":
@@ -82,7 +97,7 @@ if __name__=="__main__":
             check(not ZIP.exists(), "use a fresh version")
             with zipfile.ZipFile(archive,"x") as z:
                 for name,content in sorted(files.items()):
-                    info=zipfile.ZipInfo(SKILL.name+"/"+name, (2026,12,17,0,0,0))
+                    info=zipfile.ZipInfo(SKILL.name+"/"+name, (2026,12,20,0,0,0))
                     info.external_attr=0o100644<<16
                     z.writestr(info,content,compress_type=zipfile.ZIP_DEFLATED)
         exercise(files,archive,tmp)

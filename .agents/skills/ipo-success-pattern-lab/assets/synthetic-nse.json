@@ -1,0 +1,91 @@
+{
+  "summary": {
+    "symbol": "SYNTH",
+    "companyName": "Synthetic Packaging Limited",
+    "issueStartDate": "17-Dec-2026",
+    "issueEndDate": "22-Dec-2026",
+    "issuePrice": "Rs.90 to Rs.100",
+    "segment": "Equity",
+    "series": "EQ",
+    "status": "Active",
+    "noOfSharesBidcons": 125,
+    "noOfShareOfferedcons": 100
+  },
+  "detail": {
+    "companyName": "SYNTH",
+    "issueInfo": {
+      "symbol": "SYNTH",
+      "dataList": [
+        {
+          "title": "Symbol",
+          "value": "SYNTH"
+        },
+        {
+          "title": "Issue Period",
+          "value": "17-Dec-2026 to 22-Dec-2026"
+        },
+        {
+          "title": "Price Range",
+          "value": "Rs. 90 to Rs. 100 per Equity Share"
+        },
+        {
+          "title": "Bid Lot",
+          "value": "10 Equity Shares"
+        },
+        {
+          "title": "Issue Size",
+          "value": "Synthetic mixed offer"
+        },
+        {
+          "title": "IPO Market Timings",
+          "value": "10.00 a.m. to 5.00 p.m."
+        },
+        {
+          "title": "Cut-off time for UPI Mandate Confirmation",
+          "value": "22-Dec-2026 upto 5:00 PM"
+        }
+      ]
+    },
+    "activeCat": {
+      "updateTime": "Updated as on 18-Dec-2026 17:00:00",
+      "dataList": [
+        {
+          "srNo": "1",
+          "category": "Qualified Institutional Buyers",
+          "noOfShareOffered": 40,
+          "noOfSharesBid": 50
+        },
+        {
+          "srNo": "2",
+          "category": "Non Institutional Investors",
+          "noOfShareOffered": 20,
+          "noOfSharesBid": 25
+        },
+        {
+          "srNo": "2.1",
+          "category": "Non Institutional Investors more than Ten Lakh",
+          "noOfShareOffered": 10,
+          "noOfSharesBid": 10
+        },
+        {
+          "srNo": "2.2",
+          "category": "Non Institutional Investors more than Two Lakh",
+          "noOfShareOffered": 10,
+          "noOfSharesBid": 15
+        },
+        {
+          "srNo": "3",
+          "category": "Retail Individual Investors",
+          "noOfShareOffered": 40,
+          "noOfSharesBid": 50
+        },
+        {
+          "srNo": null,
+          "category": "Total",
+          "noOfShareOffered": 100,
+          "noOfSharesBid": 125
+        }
+      ]
+    }
+  }
+}

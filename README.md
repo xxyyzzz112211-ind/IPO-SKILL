@@ -1,6 +1,19 @@
 # IPO Success Pattern Lab
 
-The study design is recorded. The 20-IPO pilot awaits official source access. **No real IPO has been classified, no holdout selected and no model fitted.**
+[Download the Mainboard skill v2.2.0](releases/ipo-success-pattern-lab-mainboard-v2.2.0.zip) and read the [evaluation guide](.agents/skills/ipo-success-pattern-lab/references/mainboard.md). The release handles upcoming and open Indian equity IPOs with dated evidence. The public package contains synthetic inputs only. Private research is kept separately. The historical source audit remains open and there is no fitted forecast model.
+
+## Evaluate an issue
+
+From the extracted skill directory, run the example with Python 3.10 or newer.
+
+```sh
+python3 -B scripts/preflight.py --test
+python3 -B scripts/mainboard.py assets/synthetic-mainboard.json ../sample-review
+```
+
+For a real review, verify filings and exchange terms, replace the synthetic input with the reviewed case and choose a fresh output directory. The CLI writes a Markdown memo, CSV scenarios and a JSON evidence record. Saved NSE responses can be normalized with scripts/nse_offer.py. There is no automated connection to a personal account.
+
+## Archive
 
 | File | Purpose |
 | --- | --- |
@@ -22,11 +35,11 @@ python3 -B tools/package.py
 python3 -B .agents/skills/ipo-success-pattern-lab/scripts/checkpoint.py ipo_study status
 ```
 
-The release checker compares the ZIP with the source tree, extracts into a new directory, runs 35 baseline tests and 28 new tests and checks five synthetic examples. For a new release, change VERSION and the release date in tools/package.py and run with --build. Do not overwrite a prior version. Keep the baseline archive unchanged.
+The release checker compares the ZIP with the source tree, extracts into a new directory, runs 80 tests, checks seven synthetic CLI examples and restores a synthetic checkpoint. For a new release, change VERSION and the release date in tools/package.py and run with --build. Do not overwrite a prior version. Keep the baseline archive unchanged.
 
 ## Resume the task
 
-Use the latest verified journal for this study. The first start was 17 December 2026 at 17:24:08 IST. Confirm the last completed session for each venue at that instant before selecting any issues. All 13 original discovery requests received proxy 403 responses. After a network change, record a fresh audit under a new filename, or review authorized verified exports. Certify calendars, notices, prices, filings and the other evidence on the checklist. Neither an HTTP response nor a passing offline suite certifies an exchange.
+Use the latest verified journal for this study. The first start was 17 December 2026 at 17:24:08 IST. Confirm the last completed session for each venue at that instant before selecting any issues. All 13 original discovery requests received proxy 403 responses. After a network change, record a fresh audit under a new filename, or review authorized verified exports. Certify calendars, notices, prices, filings and the other evidence on the checklist. Exchange certification also requires manual coverage and licensing review.
 
 The target is 200 Mainboard and 200 combined SME issues. The pilot draws 10 Mainboard, 5 NSE Emerge and 5 BSE SME from development dates only. Both 20% and 30% are tested on the same 25-session history. The latest 30% by board, including boundary-date ties, stays out of development.
 

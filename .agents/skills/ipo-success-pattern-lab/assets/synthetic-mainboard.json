@@ -1,0 +1,125 @@
+{
+  "as_of": "2026-12-18T18:00:00+05:30",
+  "issues": [
+    {
+      "symbol": "SYNTH",
+      "name": "Synthetic Packaging Limited",
+      "board": "Mainboard",
+      "security": "Equity",
+      "opens": "2026-12-17T10:00:00+05:30",
+      "closes": "2026-12-22T17:00:00+05:30",
+      "low": "90",
+      "high": "100",
+      "lot": 10,
+      "issue_size": "Synthetic mixed offer",
+      "upi_ist": "17:00 on closing day",
+      "demand": {
+        "at": "2026-12-18T17:00:00+05:30",
+        "shares": {
+          "qib": [
+            50,
+            40
+          ],
+          "nii": [
+            25,
+            20
+          ],
+          "big_nii": [
+            10,
+            10
+          ],
+          "small_nii": [
+            15,
+            10
+          ],
+          "retail": [
+            50,
+            40
+          ],
+          "total": [
+            125,
+            100
+          ]
+        }
+      },
+      "business_type": "operating",
+      "business": "Synthetic packaging supplier.",
+      "pre_shares": 10000000,
+      "fresh": {
+        "crore": 20
+      },
+      "sale": {
+        "shares": 1000000
+      },
+      "comparable_years": 3,
+      "proceeds": "Fresh funds would expand capacity.",
+      "risk": "Delayed receipts could absorb cash.",
+      "review": "Recheck receivables and final bids.",
+      "peer_note": "Synthetic example without peers.",
+      "limitations": "Synthetic exercise only. No audited statements.",
+      "change": "No earlier synthetic draft.",
+      "scope": "consolidated",
+      "annual": [
+        {
+          "fy": 2024,
+          "revenue": 100,
+          "eps": 3,
+          "pat": 3,
+          "cfo": 2,
+          "equity": 40,
+          "debt": 22
+        },
+        {
+          "fy": 2025,
+          "revenue": 120,
+          "eps": 4,
+          "pat": 4,
+          "cfo": 3,
+          "equity": 41,
+          "debt": 21
+        },
+        {
+          "fy": 2026,
+          "revenue": 140,
+          "eps": 5,
+          "pat": 5,
+          "cfo": 4,
+          "equity": 42,
+          "debt": 20
+        }
+      ],
+      "sources": {
+        "terms": {
+          "url": "https://example.org/terms",
+          "where": "Synthetic example",
+          "observed": "2026-12-18T17:15:00+05:30"
+        },
+        "financials": {
+          "url": "https://example.org/financials",
+          "where": "Synthetic example",
+          "observed": "2026-12-18T17:15:00+05:30"
+        },
+        "capital": {
+          "url": "https://example.org/capital",
+          "where": "Synthetic example",
+          "observed": "2026-12-18T17:15:00+05:30"
+        },
+        "filing": {
+          "url": "https://example.org/filing",
+          "where": "Synthetic example",
+          "observed": "2026-12-18T17:15:00+05:30"
+        },
+        "risk": {
+          "url": "https://example.org/risk",
+          "where": "Synthetic example",
+          "observed": "2026-12-18T17:15:00+05:30"
+        },
+        "demand": {
+          "url": "https://example.org/demand",
+          "where": "Synthetic example",
+          "observed": "2026-12-18T17:15:00+05:30"
+        }
+      }
+    }
+  ]
+}

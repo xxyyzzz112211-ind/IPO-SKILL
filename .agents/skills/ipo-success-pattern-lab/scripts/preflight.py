@@ -17,7 +17,7 @@ def audit(root):
     if not manifest["files"] or not {"SKILL.md","scripts/selftest.py","scripts/outcomes.py",
             "scripts/checkpoint.py","scripts/financials.py","scripts/patterns.py",
             "scripts/universe.py","scripts/filings.py","scripts/source_audit.py",
-            "scripts/test_build.py","scripts/validation.py"}<=set(manifest["files"]):
+            "scripts/test_build.py","scripts/validation.py","scripts/mainboard.py","scripts/test_mainboard.py","scripts/nse_offer.py"}<=set(manifest["files"]):
         errors.append("incomplete manifest")
     for name,digest in manifest["files"].items():
         p=root/name
@@ -47,7 +47,7 @@ def main():
     if args.workdir:
         report["free_GB"]=round(shutil.disk_usage(args.workdir).free/1e9,2)
     if args.test and not report["errors"]:
-        run=subprocess.run([sys.executable,"-B","-m","unittest","selftest","test_build"],
+        run=subprocess.run([sys.executable,"-B","-m","unittest","selftest","test_build","test_mainboard"],
                            cwd=root/"scripts",
                            text=True,capture_output=True)
         report["tests"]=run.stderr.strip().splitlines()[-3:]

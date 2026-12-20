@@ -1,13 +1,17 @@
 ---
 name: ipo-success-pattern-lab
-description: Study Indian Mainboard, NSE Emerge and BSE SME IPOs for 20% and 30% opening gains retained through 25 sessions. Use for DRHP and RHP comparisons, business-specific financial and cash-flow analysis, historical IPO patterns, matched failures, valuation, checkpointed studies and forecast validation. Continue an existing IPO study on “Resume the task” when its saved project is available.
+description: Evaluate open and upcoming Indian Mainboard equity IPOs from SEBI filings and dated exchange bids. Compare price bands, lot costs, cash flow, valuation, peers, risks and 20% and 30% premiums through 25 closes. Also supports resuming an existing IPO study.
 ---
 
 # IPO Success Pattern Lab
 
 Use the [master prompt](references/IPO_Master_Prompt_v2.md) as the full specification. Start with the appropriate route. Work in read-only financial research. Keep user files and the study outside this skill folder.
 
-## Development build 2.1.0-dev.1
+## Mainboard release 2.2.0
+
+For a new or open issue, start with the [Mainboard evaluation guide](references/mainboard.md). Default to research on Indian Mainboard equity. When asked for all upcoming IPOs, check the current and forthcoming calendars separately. Run scripts/mainboard.py on the evidence available by the stated cutoff. If execution is unavailable, follow the same steps and identify the calculations performed manually. Never imply a live feed. The historical utilities retain their earlier board coverage. Keep independent live snapshots outside the historical study and away from the reserved sample.
+
+## Historical workflow
 
 Read the [development workflow](references/development.md) before ingesting any data. Use Python 3.10 or later. Verify the local package and journal before work. The default study takes the most recent 200 eligible Mainboard and 200 combined SME offers. Reserve the latest 30% by date, keep ties together and use seed 20261217. Require approved historical evidence before freezing the population. Use the new source audit, universe selection, filing comparisons and validation checks where applicable. Keep the final holdout inaccessible to development. No fitted model is included.
 
