@@ -1,15 +1,17 @@
 ---
 name: ipo-success-pattern-lab
-description: Evaluate open and upcoming Indian Mainboard equity IPOs from SEBI filings and dated exchange bids. Compare price bands, lot costs, cash flow, valuation, peers, risks and 20% and 30% premiums through 25 closes. Also supports resuming an existing IPO study.
+description: Evaluate open and upcoming Indian Mainboard equity IPOs from SEBI filings and dated exchange bids. Give Apply, Conditional Apply, Skip or Watchlist verdicts and bear, fair and bull listing scenarios. Compare price bands, lot costs, cash flow, valuation, peers, risks and 20% and 30% premiums through 25 closes. Also supports resuming an existing IPO study.
 ---
 
 # IPO Success Pattern Lab
 
 Use the [master prompt](references/IPO_Master_Prompt_v2.md) as the full specification. Start with the appropriate route. Work in read-only financial research. Keep user files and the study outside this skill folder.
 
-## Mainboard release 2.2.0
+## Mainboard release 2.3.0
 
 For a new or open issue, start with the [Mainboard evaluation guide](references/mainboard.md). Default to research on Indian Mainboard equity. When asked for all upcoming IPOs, check the current and forthcoming calendars separately. Run scripts/mainboard.py on the evidence available by the stated cutoff. If execution is unavailable, follow the same steps and identify the calculations performed manually. Never imply a live feed. The historical utilities retain their earlier board coverage. Keep independent live snapshots outside the historical study and away from the reserved sample.
+
+When asked for a verdict, an expected listing gain or a final-day decision, follow the [retail decision guide](references/verdicts.md) and run scripts/verdicts.py after the filing review. Give the verdict, gross percentage and rupee scenarios, latest dated category bids, and precise decision triggers. Keep Watchlist separate from Conditional Apply. Never turn an old or missing bid into Apply. Label descriptive scenarios and leave unsupported forecasts blank.
 
 ## Historical workflow
 

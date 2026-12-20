@@ -1,11 +1,11 @@
 {
   "name": "ipo-success-pattern-lab",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "release_date": "2026-12-20",
   "coverage": "All files other than assets/manifest.json",
   "files": {
-    "SKILL.md": "287468fb478463d8e9ea12f53756e3d2ee9d654befae1d4cc0d068c19148f6c1",
-    "agents/openai.yaml": "158985933d3798f7ee8340454d0398ea091e52d80db218cae2afc73f9383cbe6",
+    "SKILL.md": "172a318d6fd2babe254f52b0f265b74883953ea749c5acd1cebdb8c824ba043b",
+    "agents/openai.yaml": "67fdd833579d14afbc5beaa2d26b91892efcfe0fd8a65504d0d9654fe3744f8f",
     "assets/column-contracts.json": "217fcb430ad94337b972ffb51e998807e7d79de81230084e7ca4f96e53bf8326",
     "assets/project-instructions.md": "99e8ec05de319440ba3d277cfa62590adad46cbc182158e904b1f7c59400d9b4",
     "assets/synthetic-filings.json": "0153775a7ff736f39c32f8b768439a449d758b374f5db66e0029594448a530ff",
@@ -15,12 +15,14 @@
     "assets/synthetic-nse.json": "d1ad12b78abe72c4bdc93e1c26c2112cda6d3338b5bcc249483443bf7fa8133e",
     "assets/synthetic-peers.json": "d7d4dd0d8ef9779cdc97b366c07c1caf5869c9165e079330b1d26500de38eb6c",
     "assets/synthetic-prices.json": "fe56b68fbc44022724f7ceb3fb6568d950aef4aae7cd25c31b55e9bdba1616a2",
+    "assets/synthetic-verdicts.json": "a5b2b18afa63b4db98acd76b744e0d7c8bb03524707169e1466109f452fb3102",
     "references/IPO_Master_Prompt_v2.md": "aed4b8e61e1a4355727dc0bd7cd479946fac50738e207431281770d165122de4",
     "references/IPO_Run_Plan.md": "0175c1ceb897607e3574a7317b7083ede55caec497fd415859ddde6e8444f95e",
     "references/development.md": "caad9ac0a0e03e208cc8b3bd5457adfd2bff8e88aab17910564559841f000da9",
     "references/execution.md": "7f67a0ef3258bb516ab809dff80f2fef67543c8f957509ab7a9bfb17a91db963",
-    "references/mainboard.md": "c9ffe816aca0cfe0290951a5261caf867bf713d3704cdf081af2f7a18a0775d6",
+    "references/mainboard.md": "f89ab1a8a1ad436a6db1efe8740f25e9176bfedf5c40fd15fb439a813264aac0",
     "references/sources.md": "a865e157694850c51d71f879433c83c9c7c57c6440fdf22a365d8912ae64997e",
+    "references/verdicts.md": "c1f39b03767e831d9fa93ed3df8df92fd93359cd8945869e5749ba849973ae1b",
     "scripts/checkpoint.py": "9110345164307a4bd3bd4b2e3ecd043afd1682ed8515bf8015003961f5bebae6",
     "scripts/filings.py": "470e5519708be79d97a46e6f97472cf001972916e6f91a50206d09494419fe0d",
     "scripts/financials.py": "c7ba5c8436648b0b0cc36315726bda1231a6ec1cdebe9e28b9e45125352e10f4",
@@ -28,12 +30,14 @@
     "scripts/nse_offer.py": "130ca771e0697a88a29d771202d1b7f177ba0b7953f14969dd905aeae151a52d",
     "scripts/outcomes.py": "d5b606e5f3ea8e73e68c72244a670b9e44e774d90e6586b709a148613d888e74",
     "scripts/patterns.py": "bdae4da4be4ae586f738ec96245894333d9ecb16e28c6368c540a2b6b0fe0fbb",
-    "scripts/preflight.py": "6e54ebbfd3c45a898f8405d77a39492d46ba073b2c19c7364e9a437e8fbf6e6c",
+    "scripts/preflight.py": "324ec629925c6ad21c6f1a27653a933fb80c1af43a5ed0d523f3380090b22ec3",
     "scripts/selftest.py": "414dab9379171a0db9714204fdd582b331df42fed21fd84d2dc2c2f1237d750e",
     "scripts/source_audit.py": "9441c968fbb6e68115c640979b885d01d722d7d4321205c4bc412a816e946bea",
     "scripts/test_build.py": "3b52c48d41bea9dfc0b90788ee38356eedd605f71e37c9ed64b7213d52d802e0",
     "scripts/test_mainboard.py": "382e8c696f069f377f35a64ccf3e4119021dd8bafc9c5ea2e866084ecfa87842",
+    "scripts/test_verdicts.py": "e73e0dff5bb166611949d77e39f2baaccb2f34472dafa76ad4270e6c40e63c8a",
     "scripts/universe.py": "09836ef47de85b900ee09b756877633410fe9162f2d5478e119d969f205d6e6e",
-    "scripts/validation.py": "ed691542993e24d34886489de4e4d1058bda27ca86bc5e3589d32477095cab6c"
+    "scripts/validation.py": "ed691542993e24d34886489de4e4d1058bda27ca86bc5e3589d32477095cab6c",
+    "scripts/verdicts.py": "faa480d88b0fe8a4d0ce7c7610505fe1215db63fa93d4f0e9ac9638b5e6270cb"
   }
 }

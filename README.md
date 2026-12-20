@@ -1,6 +1,6 @@
 # IPO Success Pattern Lab
 
-[Download the Mainboard skill v2.2.0](releases/ipo-success-pattern-lab-mainboard-v2.2.0.zip) and read the [evaluation guide](.agents/skills/ipo-success-pattern-lab/references/mainboard.md). The release handles upcoming and open Indian equity IPOs with dated evidence. The public package contains synthetic inputs only. Private research is kept separately. The historical source audit remains open and there is no fitted forecast model.
+[Download the Mainboard skill v2.3.0](releases/ipo-success-pattern-lab-mainboard-v2.3.0.zip) and read the [evaluation guide](.agents/skills/ipo-success-pattern-lab/references/mainboard.md). The [retail decision guide](.agents/skills/ipo-success-pattern-lab/references/verdicts.md) covers Apply, Conditional Apply, Skip and Watchlist. The skill checks closing-day demand and market conditions and illustrates bear, fair and bull opening gains using comparable historical offerings. The public package contains synthetic inputs only. Private research is kept separately. The historical source audit remains open and there is no fitted forecast model.
 
 ## Evaluate an issue
 
@@ -9,7 +9,10 @@ From the extracted skill directory, run the example with Python 3.10 or newer.
 ```sh
 python3 -B scripts/preflight.py --test
 python3 -B scripts/mainboard.py assets/synthetic-mainboard.json ../sample-review
+python3 -B scripts/verdicts.py assets/synthetic-verdicts.json ../sample-decisions
 ```
+
+For a decision, supply a dated assessment, verified exchange bids, market evidence and eligible historical data. The verdict script writes a decision memo, CSV, JSON and a list of matched offers. The example is fictional.
 
 For a real review, verify filings and exchange terms, replace the synthetic input with the reviewed case and choose a fresh output directory. The CLI writes a Markdown memo, CSV scenarios and a JSON evidence record. Saved NSE responses can be normalized with scripts/nse_offer.py. There is no automated connection to a personal account.
 
@@ -19,6 +22,7 @@ For a real review, verify filings and exchange terms, replace the synthetic inpu
 | --- | --- |
 | [Original v2.0.0 ZIP](releases/ipo-success-pattern-lab-v2.0.zip) | Original uploaded bytes, also preserved in commit 9945233 |
 | [v2.1.0-dev.1 ZIP](releases/ipo-success-pattern-lab-v2.1.0-dev.1.zip) | Portable development build, based on the original |
+| [v2.2.0 ZIP](releases/ipo-success-pattern-lab-mainboard-v2.2.0.zip) | Mainboard filing reviews and band calculations |
 | [Project skill](.agents/skills/ipo-success-pattern-lab/SKILL.md) | Active source, with [development commands and input contracts](.agents/skills/ipo-success-pattern-lab/references/development.md) |
 | [Master](ipo_study/MASTER_PROMPT.md) and [run plan](.agents/skills/ipo-success-pattern-lab/references/IPO_Run_Plan.md) | Original standalone text documents |
 | [Preregistration](ipo_study/PREREGISTRATION.md) and [controls](ipo_study/design.json) | Sampling, blinding, discovery and release rules |
@@ -35,7 +39,7 @@ python3 -B tools/package.py
 python3 -B .agents/skills/ipo-success-pattern-lab/scripts/checkpoint.py ipo_study status
 ```
 
-The release checker compares the ZIP with the source tree, extracts into a new directory, runs 80 tests, checks seven synthetic CLI examples and restores a synthetic checkpoint. For a new release, change VERSION and the release date in tools/package.py and run with --build. Do not overwrite a prior version. Keep the baseline archive unchanged.
+The release checker compares the ZIP with the source tree, extracts into a new directory, runs 96 tests, checks eight synthetic CLI examples and restores a synthetic checkpoint. For a new release, change VERSION and the release date in tools/package.py and run with --build. Do not overwrite a prior version. Keep the baseline archive unchanged.
 
 ## Resume the task
 

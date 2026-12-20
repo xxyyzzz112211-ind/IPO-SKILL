@@ -11,7 +11,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / ".agents/skills/ipo-success-pattern-lab"
 MANIFEST = SKILL/"assets/manifest.json"
-VERSION = "2.2.0"
+VERSION = "2.3.0"
 ZIP = ROOT/"releases"/f"{SKILL.name}-mainboard-v{VERSION}.zip"
 
 
@@ -74,6 +74,9 @@ def exercise(files, archive, tmp):
     for name,v in (("list",[snap["summary"]]),("detail",snap["detail"])):
         (tmp/name).write_text(json.dumps(v))
     check(json.loads(run("nse_offer",tmp/"list",tmp/"detail","SYNTH"))["lot"]==10,"adapter")
+    run("verdicts","assets/synthetic-verdicts.json",tmp/"decisions")
+    decisions=json.loads((tmp/"decisions/decisions.json").read_text())["issues"]
+    check(decisions[0]["verdict"]=="Conditional Apply","unexpected verdict")
     project=tmp/"study"
     run("checkpoint",project,"init",skill/"references/IPO_Master_Prompt_v2.md","TEST")
     (project/"sample.txt").write_text("synthetic")
@@ -82,7 +85,7 @@ def exercise(files, archive, tmp):
     run("checkpoint",project,"bundle",backup)
     run("checkpoint",tmp/"recovered","restore",backup,sha(backup.read_bytes()))
     check((tmp/"recovered/sample.txt").read_text()=="synthetic","restore")
-    print("Verified seven synthetic CLI examples and restored a checkpoint")
+    print("Verified eight synthetic CLI examples and restored a checkpoint")
 
 
 if __name__=="__main__":

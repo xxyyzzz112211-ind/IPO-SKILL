@@ -1,4 +1,6 @@
-# Mainboard equity evaluation • 2.2.0
+# Mainboard equity evaluation • 2.3.0
+
+For verdicts and opening gains, use the [decision guide](verdicts.md) after this review.
 
 This is a research skill with an offline calculation engine. It works before bidding opens and during bidding. It has no trading functions, credentials, subscription or guaranteed live feed. An assistant with permitted source access gathers and reviews the inputs. A user with a local Python environment can independently reproduce the calculations. The tool outputs a memo, a full record and a scenario table. No prediction model passed validation.
 

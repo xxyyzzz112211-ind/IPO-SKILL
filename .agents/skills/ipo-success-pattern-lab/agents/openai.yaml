@@ -1,4 +1,4 @@
 interface:
   display_name: "Mainboard IPO Research"
-  short_description: "Evaluate Indian equity IPOs before listing"
-  default_prompt: "Use $ipo-success-pattern-lab to check open and upcoming Mainboard equity IPOs, value both band ends and separate filing evidence from provisional demand."
+  short_description: "Review mainboard IPO verdicts and listing scenarios"
+  default_prompt: "Use $ipo-success-pattern-lab to evaluate Mainboard IPOs, give conditional retail verdicts and show bear, fair and bull listing gains with current evidence."
